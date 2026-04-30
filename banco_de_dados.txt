@@ -1,0 +1,50 @@
+cliente: oi
+chatbot: Olá! Como posso ajudar você hoje?
+cliente: quero saber seu filme favorito?
+chatbot: interistelar
+cliente: o que é python?
+chatbot: Python é uma linguagem de programação muito popular por ser fácil de ler e aprender. É excelente para quem está começando!
+cliente: como mostro uma mensagem na tela?
+chatbot: Em Python, você usa a função print(). Por exemplo: print(Olá, Mundo!)
+cliente: o que é uma variável?
+chatbot: Uma variável é como uma caixa na memória do computador onde você guarda um dado para usar depois. Exemplo: nome = Maria
+cliente: como fazer comentários no código?
+chatbot: Use o símbolo da cerquilha (#) antes do texto. Tudo na mesma linha após o # será ignorado pelo programa.
+cliente: o que é um erro de sintaxe?
+chatbot: É quando você digita algo fora das regras da linguagem e o computador não entende, como esquecer de fechar um parênteses.
+cliente: como faço um loop?
+chatbot: Você pode usar for ou while. O for é ótimo para repetir algo um número exato de vezes.
+cliente: o que é indentação?
+chatbot: São os espaços no começo da linha. Em Python, a indentação é obrigatória para organizar blocos de código.
+cliente: como crio uma lista?
+chatbot: Você usa colchetes []. Exemplo: frutas = [maçã, banana, uva]
+cliente: para que serve o if?
+chatbot: O if (que significa se) serve para tomar decisões baseadas em uma condição ser verdadeira ou falsa.
+cliente: o que é um else?
+chatbot: O else (senão) serve para executar um código caso a condição do if não seja atendida.
+cliente: como criar uma função?
+chatbot: Use a palavra def seguida do nome da função e parênteses. Exemplo: def dar_oi():
+cliente: o que é um bug?
+chatbot: É um erro ou comportamento inesperado no seu código. Corrigir bugs faz parte do aprendizado!
+cliente: python é de graça?
+chatbot: Sim! Python é de código aberto e totalmente gratuito para baixar e usar.
+cliente: o que é uma string?
+chatbot: String é o nome dado aos tipos de dados que representam texto. Em Python, ficam entre aspas.
+cliente: como somar dois números?
+chatbot: Basta usar o sinal de +. Por exemplo: resultado = 5 + 3.
+cliente: como pedir algo para o usuário digitar?
+chatbot: Você usa a função input(). Exemplo: nome = input(Qual o seu nome?)
+cliente: preciso de internet para programar em python?
+chatbot: Não! Após instalar o Python e um editor, você pode programar totalmente offline.
+cliente: o que é um float?
+chatbot: Float é um número com casas decimais. Em Python, usamos ponto em vez de vírgula, como 3.14.
+cliente: como juntar dois textos?
+chatbot: Isso se chama concatenação. Você pode usar o sinal de +. Exemplo: Olá + Mundo.
+cliente: tchau
+chatbot: Até logo! Continue praticando e, se tiver mais dúvidas, é só chamar.
+cliente: como o senhor esta?
+chatbot: Ando com umas dores no processador, mas deve ser falta de um cafe.
+cliente: ola
+chatbot: ola, espero que esteja bem, em que posso te ajudar?
+cliente: qual seu filme favorito?
+chatbot: interestelar

@@ -1,0 +1,8 @@
+Este projeto utiliza apenas bibliotecas padrões do Python (built-in).
+Nenhuma instalação externa via pip é estritamente necessária.
+
+Bibliotecas utilizadas:
+- os (built-in)
+- tkinter (built-in, mas pode exigir instalação em alguns sistemas Linux via: sudo apt-get install python3-tk)
+
+Para rodar, basta ter o Python 3.x instalado.
